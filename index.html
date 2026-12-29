@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Built by Anuraj — Freelance Web Designer &amp; Developer</title>
   <meta name="description" content="I’m Anuraj Maddheshiya. I design and build custom business websites, online stores and booking systems. Explore my work and get in touch about your project.">
-  <meta name="theme-color" content="#ffa5bf">
+  <meta name="theme-color" content="#ffe054">
   <link rel="canonical" href="https://anuraj-maddheshiya.netlify.app/">
   <meta property="og:title" content="Built by Anuraj — Custom websites. Built to sell.">
   <meta property="og:description" content="Explore websites I’ve built for businesses from Prayagraj to Costa Mesa. Let’s talk about yours.">
@@ -24,6 +24,7 @@
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <filter id="sunlight" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  .65 .35 0 0 0  -1.18 1.18 1 0 0  0 0 0 1 0"/></filter>
     <symbol id="go" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="2.3"/></symbol>
     <symbol id="star" viewBox="0 0 32 32"><path d="M16 0v32M0 16h32M5 5l22 22M5 27 27 5" stroke="currentColor" stroke-width="5"/></symbol>
     <symbol id="insta" viewBox="0 0 24 24">
@@ -106,7 +107,76 @@
           <h3><a href="https://sudhamla.com/" target="_blank" rel="noopener">Sudhamla <svg aria-hidden="true"><use href="#go"/></svg></a></h3>
           <p>Shoppers can switch between Hindi and English while the products, cart and checkout stay in familiar places.</p>
         </article>
+        <article>
+          <div class="preview driving">
+            <div class="browser">
+              <div class="address">mrdrivingschooluk.netlify.app</div>
+              <img src="assets/driving.webp" width="922" height="583" loading="lazy" alt="MR Driving School — Homepage">
+              <img hidden src="assets/driving-detail.webp" width="922" height="583" loading="lazy" alt="MR Driving School — Courses">
+            </div>
+            <div class="switch" role="group" aria-label="MR Driving School preview" hidden>
+              <button aria-pressed="true">Homepage</button><button aria-pressed="false">Courses</button>
+            </div>
+          </div>
+          <p class="mono">Driving school · UK</p>
+          <h3><a href="https://mrdrivingschooluk.netlify.app/" target="_blank" rel="noopener">MR Driving School <svg aria-hidden="true"><use href="#go"/></svg></a></h3>
+          <p>Learners can compare course packages, meet their instructors and book a first driving lesson.</p>
+        </article>
+        <article>
+          <div class="preview golf">
+            <div class="browser">
+              <div class="address">golf-mart.netlify.app</div>
+              <img src="assets/golf.webp" width="922" height="583" loading="lazy" alt="Golf Thing — Collection">
+              <img hidden src="assets/golf-detail.webp" width="922" height="583" loading="lazy" alt="Golf Thing — Shop">
+            </div>
+            <div class="switch" role="group" aria-label="Golf Thing preview" hidden>
+              <button aria-pressed="true">Collection</button><button aria-pressed="false">Shop</button>
+            </div>
+          </div>
+          <p class="mono">Golf equipment · Online store</p>
+          <h3><a href="https://golf-mart.netlify.app/" target="_blank" rel="noopener">Golf Thing <svg aria-hidden="true"><use href="#go"/></svg></a></h3>
+          <p>Golfers can explore the collection by club type, compare equipment and build their own bag.</p>
+        </article>
+        <article>
+          <div class="preview hotel">
+            <div class="browser">
+              <div class="address">resturant-cum-hotel.vercel.app</div>
+              <img src="assets/hotel.webp" width="922" height="583" loading="lazy" alt="Deoghar Hotel & Dining — Homepage">
+            </div>
+            <a class="visit" href="https://resturant-cum-hotel.vercel.app/" target="_blank" rel="noopener">View website <svg aria-hidden="true"><use href="#go"/></svg></a>
+          </div>
+          <p class="mono">Hospitality · Deoghar, India</p>
+          <h3><a href="https://resturant-cum-hotel.vercel.app/" target="_blank" rel="noopener">Deoghar Hotel & Dining <svg aria-hidden="true"><use href="#go"/></svg></a></h3>
+          <p>Guests can explore suites and dining options, then check availability for their travel dates.</p>
+        </article>
+        <article>
+          <div class="preview wellness">
+            <div class="browser">
+              <div class="address">wellness-web-app-two.vercel.app</div>
+              <img src="assets/wellness.webp" width="922" height="583" loading="lazy" alt="The Priyanka Wellness — Homepage">
+              <img hidden src="assets/wellness-detail.webp" width="922" height="583" loading="lazy" alt="The Priyanka Wellness — Programmes">
+            </div>
+            <div class="switch" role="group" aria-label="The Priyanka Wellness preview" hidden>
+              <button aria-pressed="true">Homepage</button><button aria-pressed="false">Programmes</button>
+            </div>
+          </div>
+          <p class="mono">Nutrition · Consultations</p>
+          <h3><a href="https://wellness-web-app-two.vercel.app/" target="_blank" rel="noopener">The Priyanka Wellness <svg aria-hidden="true"><use href="#go"/></svg></a></h3>
+          <p>Visitors can explore nutrition programmes, get to know Priyanka and book a free consultation.</p>
+        </article>
       </div>
+      <section class="flow" id="workflow" aria-labelledby="welcome">
+        <div>
+          <p class="mono">Shopify · Email automation</p>
+          <h2 id="welcome">From signup <em>to first order.</em></h2>
+          <p>I built a Shopify welcome email workflow to give new subscribers a reason to make their first purchase.</p>
+        </div>
+        <ol>
+          <li><h3>Someone signs up</h3><p>A visitor joins the store’s email list, triggering the welcome workflow.</p></li>
+          <li><h3>They get 20% off</h3><p>Shopify automatically sends my welcome email with a discount for their first order.</p></li>
+          <li><h3>The offer expires in 6 days</h3><p>The email makes the deadline clear so shoppers know how long they have to use the discount.</p></li>
+        </ol>
+      </section>
     </section>
     <section class="dark" id="services">
       <div class="wrap section split">
@@ -129,10 +199,6 @@
         <h2>Hi, I’m <em>Anuraj.</em></h2>
         <p>I’m Anuraj Maddheshiya. When we start a project, my first question is always the same. What should someone be able to do on your site?</p>
         <p>That answer shapes everything I build, from the first headline to the payment screen. You work directly with me through design, development and launch.</p>
-        <div class="profile">
-          <a class="textlink" href="engineering.html">Engineering portfolio <svg aria-hidden="true"><use href="#go"/></svg></a>
-          <a class="textlink" href="https://drive.google.com/file/d/1U5CvzqNHY1lJ2kWB8Q_oqXozoL4pnMvd/view?usp=drive_link" target="_blank" rel="noopener">Résumé <svg aria-hidden="true"><use href="#go"/></svg></a>
-        </div>
       </div>
     </section>
     <section class="wrap section split" id="faq">
