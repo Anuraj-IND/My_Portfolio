@@ -57,19 +57,10 @@ h1 em{display:inline-block;font-size:1.19em;position:relative;border:1.6px solid
 .actions{gap:14px;margin-top:1.8em}
 .cursor{width:111%;justify-self:center;position:relative}
 .cursor img{width:100%;mask-image:linear-gradient(to bottom,transparent,black 3%,black 97%,transparent),linear-gradient(to right,transparent,black 7%,black 93%,transparent);mask-composite:intersect}
-.replay{display:none}
 
 /* A quick design pass. All geometry except the absolute selection stays fixed. */
 @media (prefers-reduced-motion:no-preference){
   .hero{position:relative;isolation:isolate;overflow:clip}
-  .replay{
-    display:grid;place-items:center;position:absolute;right:0;bottom:0;
-    width:44px;height:44px;border-radius:50%;border:1px solid #100e1259;
-    transition:background .2s,color .2s
-  }
-  .replay svg{width:21px;height:21px}
-  .replay:is(:hover,:focus-visible){color:var(--paper);background:var(--ink)}
-  .replay:active svg{transform:rotate(-35deg)}
   .designing{--drag:1.06s cubic-bezier(.42,0,.17,1) .53s backwards}
   .designing:before{
     content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;
@@ -104,9 +95,6 @@ h1 em{display:inline-block;font-size:1.19em;position:relative;border:1.6px solid
   }
   .designing .cursor:before{left:19%;top:15%}
   .designing .cursor:after{left:71%;top:68%;animation-delay:1.62s}
-}
-@media(max-width:760px){
-  .replay{right:-5%}
 }
 @keyframes blueprint{
   0%,100%{opacity:0}
