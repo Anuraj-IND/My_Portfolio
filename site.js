@@ -2,6 +2,16 @@ const toggle = document.querySelector('#toggle');
 const menu = document.querySelector('#menu');
 const mobile = matchMedia('(max-width: 760px)');
 
+// CSS runs the first pass, even when JavaScript is unavailable.
+const hero = document.querySelector('.hero');
+const replay = hero.querySelector('.replay');
+replay.hidden = false;
+replay.addEventListener('click', () => {
+  hero.classList.remove('designing');
+  void hero.offsetWidth; // Commit the resting state before restarting the sequence.
+  hero.classList.add('designing');
+});
+
 function setMenu(open) {
   toggle.setAttribute('aria-expanded', String(open));
   menu.hidden = mobile.matches && !open;
